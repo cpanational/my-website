@@ -337,6 +337,14 @@ header.mopen .hang{display:none}
 #book .idx>aside h2,#book .contact span,#book .contact a{color:#F2CD6B}
 #book .contact a{border-bottom-color:rgba(242,205,107,.45)}
 #book .contact a:hover{color:#FFE29A;border-bottom-color:#FFE29A}
+/* hours table */
+#book .contact .hrs{width:100%;border-collapse:collapse;margin-top:6px;font-size:14.5px}
+#book .contact .hrs th,#book .contact .hrs td{padding:9px 0;border-top:1px solid rgba(250,249,246,.16);text-align:left;vertical-align:top;font-weight:400;line-height:1.4}
+#book .contact .hrs tr:first-child th,#book .contact .hrs tr:first-child td{border-top:0}
+#book .contact .hrs th{color:#C9D6D6;padding-right:14px;width:46%}
+#book .contact .hrs td{color:#F2CD6B;font-variant-numeric:tabular-nums}
+#book .contact .hrs tr.ts th{color:var(--paper)}
+#book .contact .hn2{margin:8px 0 0;font-size:13.5px;color:#C9D6D6}
 /* christmas */
 :root{--ac:#B3261E;--ac2:#8E1D17;--ink:#16261E;--stone:#F3EFE8;--gold:#D8B45A}
 .hero{background:linear-gradient(180deg,rgba(24,74,56,.86),rgba(15,52,39,.93)),url(wasatch.jpg) center 40%/cover #184A38}
@@ -470,7 +478,7 @@ footer .xmas{color:var(--ac);font-weight:500}
       <div><b>Phone</b><span><a href="tel:+18012101188">801-210-1188</a></span></div>
       <div><b>Email</b><span><a href="mailto:contact@cpanational.com">contact@cpanational.com</a></span></div>
       <div><b>Office</b><span>1602 West 3500 South, Ste 203<br>Salt Lake City, UT 84119</span></div>
-      <div><b>Hours</b><span>Mon to Fri, 9:00 AM to 5:00 PM</span><br><span style="font-size:17px;font-family:var(--sans);font-weight:400">Open 7 days a week during tax season, January 15 to April 15.<br>Closed Dec 24, Dec 25, Dec 31 and Jan 1.</span></div>
+      <div><b>Hours</b><table class="hrs"><tbody><tr><th scope="row">Monday to Friday</th><td>9:00 AM &ndash; 5:00 PM</td></tr><tr><th scope="row">Saturday and Sunday</th><td>By appointment</td></tr><tr class="ts"><th scope="row">Jan. 15 &ndash; April 16</th><td>Open 7 days<br>9:00 AM &ndash; 6:00 PM</td></tr></tbody></table><p class="hn2">Closed Dec 24, Dec 25, Dec 31 and Jan 1.</p></div>
     </div>
     
   </aside>
