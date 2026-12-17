@@ -317,6 +317,22 @@ header.mopen .hang{display:none}
 #lb::backdrop{background:rgba(10,20,16,.86)}
 #lb img{display:block;max-width:94vw;max-height:86vh;border-radius:20px}
 .lbx{display:block;margin:12px auto 0;min-height:44px;padding:0 24px;border-radius:999px;border:0;background:var(--paper);color:var(--ink);font:500 15px var(--sans);cursor:pointer}
+/* compact faq + contact */
+#faq.sec{padding-block:clamp(44px,5vw,68px)}
+#faq .idx>aside h2{font-size:clamp(28px,3vw,38px)}
+#faq .idx>div{max-width:780px}
+#faq summary{font:500 17.5px/1.4 var(--sans);letter-spacing:-.005em;padding:15px 4px;min-height:52px;gap:16px}
+#faq summary::after{width:9px;height:9px}
+#faq summary:hover{padding-inline:12px}
+#faq details>div{padding:0 4px 18px;font-size:15.5px;line-height:1.6}
+#faq details>div p{margin:0;max-width:62ch}
+#book .contact{margin-top:22px}
+#book .contact div{padding:11px 0}
+#book .contact b{font-size:12px;letter-spacing:0}
+#book .contact span{font:400 16px/1.45 var(--sans)}
+#book .contact a{text-decoration:none;border-bottom:1px solid rgba(250,249,246,.3)}
+#book .contact a:hover{border-color:var(--paper)}
+#book .idx>aside p:not(.note){font-size:15.5px}
 /* christmas */
 :root{--ac:#B3261E;--ac2:#8E1D17;--ink:#16261E;--stone:#F3EFE8;--gold:#D8B45A}
 .hero{background:linear-gradient(180deg,rgba(24,74,56,.86),rgba(15,52,39,.93)),url(wasatch.jpg) center 40%/cover #184A38}
