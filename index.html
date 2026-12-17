@@ -354,6 +354,20 @@ header.mopen .hang{display:none}
 .quick b{transition:background .35s var(--ease)}
 /* readiness heading highlight */
 #rc{display:block;width:fit-content;max-width:100%;background:linear-gradient(transparent 52%,#F2CD6B 52%);padding:0 .14em;margin-left:-.14em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+/* tighter vertical spacing */
+.sec{padding-block:clamp(36px,4.4vw,60px)}
+#faq.sec{padding-block:clamp(32px,4vw,48px)}
+.hero{padding-bottom:clamp(36px,4.5vw,56px)}
+.hero .hn{margin-bottom:20px}
+.svh{margin-bottom:20px;gap:clamp(12px,3vw,40px)}
+.svtabs{margin-bottom:18px}
+.svd{margin-bottom:14px}
+.svcta{margin-top:18px}
+.ofh{margin-bottom:20px}
+#pricing .idx{margin-bottom:22px!important}
+.idx{gap:clamp(16px,3vw,48px)}
+.svh h2{margin-bottom:0}
+@media(max-width:640px){.sec{padding-block:32px}#faq.sec{padding-block:28px}}
 /* christmas */
 :root{--ac:#B3261E;--ac2:#8E1D17;--ink:#16261E;--stone:#F3EFE8;--gold:#D8B45A}
 .hero{background:linear-gradient(180deg,rgba(24,74,56,.86),rgba(15,52,39,.93)),url(wasatch.jpg) center 40%/cover #184A38}
