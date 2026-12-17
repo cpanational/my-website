@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CPA Accounting &amp; Taxes | National Services, Salt Lake City, Utah</title>
-<meta name="description" content="Tax preparation, tax planning, payroll, bookkeeping, sales tax, business consulting, entity selection, notary public and retirement planning. Salt Lake City, Utah, serving clients across the West and beyond.">
+<meta name="description" content="Tax preparation, tax planning, payroll, bookkeeping, sales tax, business consulting, entity selection, notary public and retirement planning. Salt Lake City, Utah, serving clients in all 50 states.">
 <meta name="theme-color" content="#184A38">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CPA Accounting &amp; Taxes | National Services">
@@ -407,11 +407,11 @@ footer .xmas{color:var(--ac);font-weight:500}
   <div>
     <p class="greet">Happy holidays from our family to yours</p>
     <h1>Your numbers, handled with care.</h1>
-    <p class="lead">Accounting isn't for everyone, and not everyone has the time to do it well. Complete tax services with a personal touch for thousands of clients, based in Utah and working across the West and beyond.</p>
+    <p class="lead">Accounting isn't for everyone, and not everyone has the time to do it well. Complete tax services with a personal touch for thousands of clients, based in Utah and serving clients in all 50 states.</p>
     <div class="acts"><a class="btn" href="#book">Book a consultation</a><a class="btn line" href="https://securelogin.sharefile.com/">Client portal login</a></div>
     <div class="trust">
-      <div><b>Thousands</b><span>of clients, mostly in Utah</span></div>
-      <div><b>8 states</b><span>and growing: UT, NV, CA, ID, NE, FL, TX, SC</span></div>
+      <div><b>Thousands</b><span>of individual and business clients</span></div>
+      <div><b>50 states</b><span>We prepare returns for clients nationwide</span></div>
       <div><b class="blank">License no.</b><span>CPA license details to be added</span></div>
     </div>
   </div>
@@ -500,9 +500,9 @@ footer .xmas{color:var(--ac);font-weight:500}
 <script>
 {
 const $=id=>document.getElementById(id);
-const st=['Utah','Nevada','California','Idaho','Nebraska','Florida','Texas','South Carolina'];
+const st=['Utah','Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming'];
 {const c=document.querySelector('.chips');if(c)c.innerHTML=st.map((s,i)=>`<span${i?'':' class="h"'}>${s}</span>`).join('')}
-$('c-state').innerHTML=st.concat('Other').map(s=>`<option>${s}</option>`).join('');
+$('c-state').innerHTML=st.map(s=>`<option>${s}</option>`).join('');
 $('c-svc').innerHTML=['Tax preparation','Tax planning','Payroll','Bookkeeping','Sales tax','Business consulting','Business entity selection','Notary public','Retirement planning','Not sure yet'].map(s=>`<option>${s}</option>`).join('');
 $('yr').textContent=new Date().getFullYear();
 const lb=$('lb');if(lb){document.querySelectorAll('.ph').forEach(b=>b.addEventListener('click',()=>{const im=lb.querySelector('img');im.src=b.dataset.full;im.alt=b.querySelector('img').alt;lb.showModal()}));lb.addEventListener('click',e=>{if(e.target!==lb.querySelector('img'))lb.close()})}
