@@ -266,12 +266,7 @@ html{-webkit-text-size-adjust:100%}
 header.mopen .hang{display:none}
 @media(max-width:640px){.hang{left:30px;right:30px}}
 .hero::after{height:38px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V20Q120 2 240 18T480 16T720 20T960 12T1200 18T1440 14V40Z' fill='%23FAF9F6'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
-.ice{position:relative}
-.ice::after,.notice::after,.card::after{content:"";position:absolute;left:18px;right:18px;top:6px;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 20'%3E%3Cpath d='M0 0h12L6 13zM15 0h13L21.500 20zM31 0h9L35.500 10zM43 0h14L50 16z' fill='%23D3E8F4'/%3E%3C/svg%3E") repeat-x;background-size:60px 20px;pointer-events:none;opacity:.95}
-.card{position:relative}.card::after{top:0}
-.quick a{position:relative}
-.quick a::after{content:"";position:absolute;left:0;right:0;top:0;height:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 20'%3E%3Cpath d='M0 0h12L6 13zM15 0h13L21.500 20zM31 0h9L35.500 10zM43 0h14L50 16z' fill='%23D3E8F4'/%3E%3C/svg%3E") repeat-x;background-size:60px 20px;pointer-events:none;opacity:.8}
-.quick a+a::after{left:20px}
+.quick a{position:relative}.card{position:relative}
 .notice svg.tree{width:84px;height:96px}
 .tree .tw{animation:tw 2.2s ease-in-out infinite}.tree .tw:nth-of-type(2n){animation-delay:.8s}.tree .tw:nth-of-type(3n){animation-delay:1.5s}
 .hero .hn{margin-bottom:28px}
@@ -453,6 +448,7 @@ document.querySelector('.chips').innerHTML=st.map((s,i)=>`<span${i?'':' class="h
 $('c-state').innerHTML=st.concat('Other').map(s=>`<option>${s}</option>`).join('');
 $('c-svc').innerHTML=['Tax preparation','Tax planning','Payroll','Bookkeeping','Sales tax','Business consulting','Business entity selection','Notary public','Retirement planning','Not sure yet'].map(s=>`<option>${s}</option>`).join('');
 $('yr').textContent=new Date().getFullYear();
+
 const hg=document.querySelector('.hang');
 if(hg){const draw=()=>{const W=hg.clientWidth,n=Math.max(3,Math.round(W/90)),sg=Math.min(W/n,90),cols=['#E0352B','#F2C14E','#2FA36B','#fff3d6'];let d='M0 3',b='',k=0;
 for(let i=0;i<n;i++){const x0=i*W/n,x1=(i+1)*W/n,cx=(x0+x1)/2,cy=3+2*14;d+=` Q${cx.toFixed(1)} ${cy} ${x1.toFixed(1)} 3`;
