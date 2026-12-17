@@ -300,6 +300,23 @@ header.mopen .hang{display:none}
 .svcta b{display:block;font:300 clamp(22px,2.4vw,30px)/1.2 var(--serif);letter-spacing:-.02em}
 .svcta span{color:#C9D6D6;font-size:15.5px}
 .svcta .btn{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+/* office gallery */
+.ofh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,4vw,64px);align-items:end;margin-bottom:30px}
+.ofh h2{margin:0;font-size:clamp(36px,4.6vw,62px)}.ofh p{margin:0 0 16px;font-size:17px}
+@media(max-width:760px){.ofh{grid-template-columns:minmax(0,1fr)}}
+.gal{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-template-rows:repeat(2,clamp(190px,22vw,310px));gap:14px}
+.ph{position:relative;padding:0;border:1px solid var(--line);border-radius:28px;overflow:hidden;cursor:zoom-in;background:var(--stone);transition:box-shadow .4s var(--ease),transform .4s var(--ease)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.ph:hover{box-shadow:0 16px 36px rgba(22,37,43,.18);transform:translateY(-3px)}
+.ph:hover img{transform:scale(1.05)}
+.ph span{position:absolute;left:14px;bottom:14px;padding:8px 16px;border-radius:999px;background:rgba(250,249,246,.92);color:var(--ink);font:500 14px var(--sans);backdrop-filter:blur(6px)}
+.p-b{grid-column:1/span 4;grid-row:1/span 2}.p-e{grid-column:5/span 8}.p-w{grid-column:5/span 4}.p-l{grid-column:9/span 4}
+.p-b img{object-position:50% 40%}
+@media(max-width:760px){.gal{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-rows:clamp(210px,62vw,320px)}.p-b,.p-e,.p-w,.p-l{grid-column:auto;grid-row:auto}.p-b{grid-row:span 2}}
+#lb{padding:0;border:0;background:transparent;max-width:94vw;max-height:92vh;overflow:visible}
+#lb::backdrop{background:rgba(10,20,16,.86)}
+#lb img{display:block;max-width:94vw;max-height:86vh;border-radius:20px}
+.lbx{display:block;margin:12px auto 0;min-height:44px;padding:0 24px;border-radius:999px;border:0;background:var(--paper);color:var(--ink);font:500 15px var(--sans);cursor:pointer}
 /* christmas */
 :root{--ac:#B3261E;--ac2:#8E1D17;--ink:#16261E;--stone:#F3EFE8;--gold:#D8B45A}
 .hero{background:linear-gradient(180deg,rgba(24,74,56,.86),rgba(15,52,39,.93)),url(wasatch.jpg) center 40%/cover #184A38}
@@ -344,7 +361,7 @@ footer .xmas{color:var(--ac);font-weight:500}
   <nav id="nav" aria-label="Main">
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Services</button><div class="menu"><a href="#services" data-tab="ind">Individuals and families</a><a href="#services" data-tab="biz">Small business</a><a href="#services" data-tab="adv">Planning and advisory</a><a href="#services" data-tab="ind">Notary public</a></div></div>
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Pricing &amp; FAQ</button><div class="menu"><a href="#pricing">Pricing</a><a href="#faq">Questions</a></div></div>
-    <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">About</button><div class="menu"><a href="#book">Contact and office</a></div></div>
+    <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">About</button><div class="menu"><a href="#office">Our office</a><a href="#book">Contact and office</a></div></div>
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Client portal</button><div class="menu"><a href="https://securelogin.sharefile.com/">Log in</a><a href="https://securelogin.sharefile.com/?cmd=p">Forgot your password?</a><a href="https://cpanational.com/guide-to-using-the-portal/">Guide to using the portal</a></div></div>
     <a class="btn sm" href="#book">Book a consultation</a>
   </nav>
@@ -403,6 +420,17 @@ footer .xmas{color:var(--ac);font-weight:500}
   </div>
 </div></section>
 
+<section class="sec stone pad" id="office"><div class="wrap">
+  <div class="ofh"><h2>Visit our office</h2><div><p class="mute">1602 West 3500 South, Ste 203, Salt Lake City, UT 84119. Drop in, or work with us entirely by phone, video and secure upload.</p><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=1602+West+3500+South+Salt+Lake+City+UT+84119">Get directions</a></div></div>
+  <div class="gal">
+    <button class="ph p-b" type="button" data-full="img/office-building.jpg"><img src="img/office-building.jpg" width="1100" height="1257" loading="lazy" alt="The building at 1602 West 3500 South, with the Office Suites sign above the entrance"><span>Find us at 1602</span></button>
+    <button class="ph p-e" type="button" data-full="img/office-entrance.jpg"><img src="img/office-entrance.jpg" width="1600" height="1200" loading="lazy" alt="Our front door, looking through the etched glass logo into the reception area"><span>Welcome</span></button>
+    <button class="ph p-w" type="button" data-full="img/office-waiting.jpg"><img src="img/office-waiting.jpg" width="1600" height="1200" loading="lazy" alt="The client waiting area with armchairs and a world map wall"><span>Waiting area</span></button>
+    <button class="ph p-l" type="button" data-full="img/office-lounge.jpg"><img src="img/office-lounge.jpg" width="1600" height="1200" loading="lazy" alt="Armchairs in front of the lit world map wall"><span>Client lounge</span></button>
+  </div>
+  <dialog id="lb" aria-label="Photo viewer"><img alt=""><button type="button" class="lbx" aria-label="Close photo">Close</button></dialog>
+</div></section>
+
 <section class="sec pad" id="faq"><div class="wrap idx">
   <aside><h2>Questions</h2></aside>
   <div>
@@ -449,6 +477,8 @@ const st=['Utah','Nevada','California','Idaho','Nebraska','Florida','Texas','Sou
 $('c-state').innerHTML=st.concat('Other').map(s=>`<option>${s}</option>`).join('');
 $('c-svc').innerHTML=['Tax preparation','Tax planning','Payroll','Bookkeeping','Sales tax','Business consulting','Business entity selection','Notary public','Retirement planning','Not sure yet'].map(s=>`<option>${s}</option>`).join('');
 $('yr').textContent=new Date().getFullYear();
+const lb=$('lb');if(lb){document.querySelectorAll('.ph').forEach(b=>b.addEventListener('click',()=>{const im=lb.querySelector('img');im.src=b.dataset.full;im.alt=b.querySelector('img').alt;lb.showModal()}));lb.addEventListener('click',e=>{if(e.target!==lb.querySelector('img'))lb.close()})}
+
 const tabs=[...document.querySelectorAll('.svtab')];
 const pickTab=(t,focus)=>{tabs.forEach(b=>{const on=b===t;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()};
 tabs.forEach((t,i)=>{t.addEventListener('click',()=>pickTab(t));t.addEventListener('keydown',e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(k){e.preventDefault();pickTab(tabs[(i+k+tabs.length)%tabs.length],true)}})});
