@@ -243,6 +243,20 @@ html{-webkit-text-size-adjust:100%}
  .quick b{font-size:19px}
 }
 @media(hover:none){.btn:hover,.quick a:hover,.chips span:hover{transform:none}.btn:hover,.quick a:hover,.chips span:hover,.tier:hover{box-shadow:none}}
+/* holiday notice */
+.notice{position:relative;margin:-36px auto 0;max-width:1240px;z-index:3;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(14px,3vw,32px);padding:clamp(22px,2.6vw,30px) clamp(20px,3vw,40px) clamp(18px,2.4vw,28px);background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:28px;box-shadow:0 14px 36px rgba(22,37,43,.14);overflow:hidden}
+.notice::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(135deg,#B3261E 0 12px,#fff 12px 24px)}
+.notice svg{width:64px;height:64px;flex:none}
+.notice h2{font:400 clamp(22px,2.4vw,30px)/1.15 var(--serif);letter-spacing:-.02em;margin:0 0 4px}
+.notice p{margin:0;color:var(--mute);font-size:15.5px}
+.days{display:flex;gap:10px;flex-wrap:wrap}
+.day{min-width:96px;text-align:center;padding:10px 14px;border-radius:18px;background:var(--stone);transition:transform .3s var(--ease),box-shadow .3s}
+.day:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(22,37,43,.14)}
+.day:first-child{background:#B3261E;color:#fff}.day:last-child{background:#1E5A46;color:#fff}
+.day b{display:block;font:400 28px/1 var(--mono);letter-spacing:-.04em}
+.day span{font-size:13px}
+@media(max-width:820px){.notice{grid-template-columns:auto minmax(0,1fr);margin-inline:max(5vw,20px)}.days{grid-column:1/-1}}
+@media(max-width:480px){.notice svg{width:48px;height:48px}.day{flex:1}}
 /* christmas */
 :root{--ac:#B3261E;--ac2:#8E1D17;--ink:#16261E;--stone:#F3EFE8;--gold:#D8B45A}
 .hero{background:linear-gradient(180deg,rgba(24,74,56,.86),rgba(15,52,39,.93)),url(wasatch.jpg) center 40%/cover #184A38}
@@ -267,6 +281,14 @@ html{-webkit-text-size-adjust:100%}
 .candy{height:8px;background:repeating-linear-gradient(135deg,#B3261E 0 14px,#fff 14px 28px)}
 footer .xmas{color:var(--ac);font-weight:500}
 @media(max-width:640px){.lights{top:84px}}
+/* notice at top */
+.hero{padding-top:112px!important}
+.hero .hn{position:relative;z-index:3}
+.hero .hn .notice{margin:0 auto;color:var(--ink)}
+.hero .lights{position:relative;top:auto;height:44px;margin:8px calc(-1*max(5vw,20px)) 18px}
+.hero .grid{position:relative;z-index:2}
+@media(max-width:820px){.hero .hn .notice{margin-inline:0}}
+@media(max-width:640px){.hero{padding-top:96px!important}.hero .lights{top:auto}}
 @media(prefers-reduced-motion:reduce){.snow{display:none}.lights circle{animation:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -285,8 +307,14 @@ footer .xmas{color:var(--ac);font-weight:500}
   </nav>
 </div></header>
 
-<section class="hero pad" id="top"><div class="snow" aria-hidden="true"></div><div class="lights" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none"><path class="w" d="M-10 6 Q30 34 60 6 Q90 34 120 6 Q150 34 180 6 Q210 34 240 6 Q270 34 300 6 Q330 34 360 6 Q390 34 420 6 Q450 34 480 6 Q510 34 540 6 Q570 34 600 6 Q630 34 660 6 Q690 34 720 6 Q750 34 780 6 Q810 34 840 6 Q870 34 900 6 Q930 34 960 6 Q990 34 1020 6 Q1050 34 1080 6 Q1110 34 1140 6 Q1170 34 1200 6 Q1230 34 1260 6 Q1290 34 1320 6 Q1350 34 1380 6 Q1410 34 1440 6"/><circle cx="30" cy="20" r="6" fill="#E0352B"/><circle cx="90" cy="20" r="6" fill="#F2C14E"/><circle cx="150" cy="20" r="6" fill="#2FA36B"/><circle cx="210" cy="20" r="6" fill="#fff3d6"/><circle cx="270" cy="20" r="6" fill="#E0352B"/><circle cx="330" cy="20" r="6" fill="#F2C14E"/><circle cx="390" cy="20" r="6" fill="#2FA36B"/><circle cx="450" cy="20" r="6" fill="#fff3d6"/><circle cx="510" cy="20" r="6" fill="#E0352B"/><circle cx="570" cy="20" r="6" fill="#F2C14E"/><circle cx="630" cy="20" r="6" fill="#2FA36B"/><circle cx="690" cy="20" r="6" fill="#fff3d6"/><circle cx="750" cy="20" r="6" fill="#E0352B"/><circle cx="810" cy="20" r="6" fill="#F2C14E"/><circle cx="870" cy="20" r="6" fill="#2FA36B"/><circle cx="930" cy="20" r="6" fill="#fff3d6"/><circle cx="990" cy="20" r="6" fill="#E0352B"/><circle cx="1050" cy="20" r="6" fill="#F2C14E"/><circle cx="1110" cy="20" r="6" fill="#2FA36B"/><circle cx="1170" cy="20" r="6" fill="#fff3d6"/><circle cx="1230" cy="20" r="6" fill="#E0352B"/><circle cx="1290" cy="20" r="6" fill="#F2C14E"/><circle cx="1350" cy="20" r="6" fill="#2FA36B"/><circle cx="1410" cy="20" r="6" fill="#fff3d6"/></svg></div>
+<section class="hero pad" id="top"><div class="snow" aria-hidden="true"></div>
 <svg class="ridge" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true" fill="none" stroke="rgba(255,255,255,.22)" stroke-width="1.2"><path d="M0 170 L140 120 L250 150 L420 70 L520 125 L700 20 L790 90 L850 62 L960 135 L1110 95 L1230 160 L1340 120 L1440 160"/><path d="M0 200 L170 150 L300 185 L480 120 L640 180 L820 130 L1000 190 L1200 140 L1440 190" stroke="rgba(255,255,255,.12)"/></svg>
+<div class="wrap hn"><aside class="notice" aria-label="Holiday closures">
+  <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c6 10 14 14 14 24a14 14 0 01-28 0c0-10 8-14 14-24z" fill="#1E5A46"/><path d="M32 18c4 6 9 9 9 16a9 9 0 01-18 0c0-7 5-10 9-16z" fill="#2FA36B"/><circle cx="24" cy="46" r="5" fill="#B3261E"/><circle cx="34" cy="50" r="5" fill="#B3261E"/><circle cx="41" cy="44" r="4" fill="#D63A30"/></svg>
+  <div><h2>Closed for the holidays</h2><p>Our office is closed on Christmas Day and New Year's Day. We'll be back the next business day, and you can still log in to the client portal any time.</p></div>
+  <div class="days"><div class="day"><b>Dec 25</b><span>Friday, Christmas Day</span></div><div class="day"><b>Jan 1</b><span>Friday, New Year's Day</span></div></div>
+</aside></div>
+<div class="lights" aria-hidden="true"><svg viewBox="0 0 1440 56" preserveAspectRatio="none"><path class="w" d="M-10 6 Q30 34 60 6 Q90 34 120 6 Q150 34 180 6 Q210 34 240 6 Q270 34 300 6 Q330 34 360 6 Q390 34 420 6 Q450 34 480 6 Q510 34 540 6 Q570 34 600 6 Q630 34 660 6 Q690 34 720 6 Q750 34 780 6 Q810 34 840 6 Q870 34 900 6 Q930 34 960 6 Q990 34 1020 6 Q1050 34 1080 6 Q1110 34 1140 6 Q1170 34 1200 6 Q1230 34 1260 6 Q1290 34 1320 6 Q1350 34 1380 6 Q1410 34 1440 6"/><circle cx="30" cy="20" r="6" fill="#E0352B"/><circle cx="90" cy="20" r="6" fill="#F2C14E"/><circle cx="150" cy="20" r="6" fill="#2FA36B"/><circle cx="210" cy="20" r="6" fill="#fff3d6"/><circle cx="270" cy="20" r="6" fill="#E0352B"/><circle cx="330" cy="20" r="6" fill="#F2C14E"/><circle cx="390" cy="20" r="6" fill="#2FA36B"/><circle cx="450" cy="20" r="6" fill="#fff3d6"/><circle cx="510" cy="20" r="6" fill="#E0352B"/><circle cx="570" cy="20" r="6" fill="#F2C14E"/><circle cx="630" cy="20" r="6" fill="#2FA36B"/><circle cx="690" cy="20" r="6" fill="#fff3d6"/><circle cx="750" cy="20" r="6" fill="#E0352B"/><circle cx="810" cy="20" r="6" fill="#F2C14E"/><circle cx="870" cy="20" r="6" fill="#2FA36B"/><circle cx="930" cy="20" r="6" fill="#fff3d6"/><circle cx="990" cy="20" r="6" fill="#E0352B"/><circle cx="1050" cy="20" r="6" fill="#F2C14E"/><circle cx="1110" cy="20" r="6" fill="#2FA36B"/><circle cx="1170" cy="20" r="6" fill="#fff3d6"/><circle cx="1230" cy="20" r="6" fill="#E0352B"/><circle cx="1290" cy="20" r="6" fill="#F2C14E"/><circle cx="1350" cy="20" r="6" fill="#2FA36B"/><circle cx="1410" cy="20" r="6" fill="#fff3d6"/></svg></div>
 <div class="wrap grid">
   <div>
     <p class="greet">Happy holidays from our family to yours</p>
@@ -378,7 +406,7 @@ footer .xmas{color:var(--ac);font-weight:500}
       <div><b>Phone</b><span><a href="tel:+18012101188">801-210-1188</a></span></div>
       <div><b>Email</b><span><a href="mailto:contact@cpanational.com">contact@cpanational.com</a></span></div>
       <div><b>Office</b><span>1602 West 3500 South, Ste 203<br>Salt Lake City, UT 84119</span></div>
-      <div><b>Hours</b><span class="blank">Add office hours</span></div>
+      <div><b>Hours</b><span class="blank">Add office hours</span><br><span style="font-size:17px;font-family:var(--sans);font-weight:400">Closed Dec 25 and Jan 1</span></div>
     </div>
     
   </aside>
