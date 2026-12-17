@@ -315,7 +315,7 @@ footer .xmas{color:var(--ac);font-weight:500}
   <nav id="nav" aria-label="Main">
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Services</button><div class="menu"><a href="#services">Individuals and families</a><a href="#services">Small business</a><a href="#services">Planning and advisory</a><a href="#book">Notary public</a></div></div>
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Process</button><div class="menu"><a href="#process">How it works</a><a href="#pricing">Pricing</a><a href="#faq">Questions</a></div></div>
-    <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">About</button><div class="menu"><a href="#about">Credentials and clients</a><a href="#about">States we serve</a><a href="#book">Contact and office</a></div></div>
+    <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">About</button><div class="menu"><a href="#faq">Can you handle my state?</a><a href="#book">Contact and office</a></div></div>
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Client portal</button><div class="menu"><a href="https://securelogin.sharefile.com/">Log in</a><a href="https://securelogin.sharefile.com/?cmd=p">Forgot your password?</a><a href="https://cpanational.com/guide-to-using-the-portal/">Guide to using the portal</a></div></div>
     <div class="dd"><button type="button" aria-expanded="false" aria-haspopup="true">Make a payment</button><div class="menu"><a href="https://cpanational.com/make-a-payment/">Pay online</a><a href="https://cpanational.com/resources/where-is-my-refund/">Where is my refund?</a></div></div>
     <a class="btn sm" href="#book">Book a consultation</a>
@@ -387,20 +387,6 @@ footer .xmas{color:var(--ac);font-weight:500}
   </div>
 </div></section>
 
-<section class="sec stone pad" id="about"><div class="wrap idx">
-  <aside><h2>Credentials and clients</h2></aside>
-  <div>
-    <div class="proof">
-      <div><b>Thousands</b><span>of individual and business clients</span></div>
-      <div><b>8 states</b><span>served and growing</span></div>
-      <div><b class="blank">CPA license no.</b><span>Add license number and state</span></div>
-      <div><b class="blank">Years in practice</b><span>Add the year the firm started</span></div>
-    </div>
-    <div class="chips" aria-label="States served"></div>
-    <p class="note">Credentials, memberships and client reviews will be added here once the firm provides them. We only publish what the firm can verify.</p>
-  </div>
-</div></section>
-
 <section class="sec pad" id="faq"><div class="wrap idx">
   <aside><h2>Questions</h2></aside>
   <div>
@@ -444,7 +430,7 @@ footer .xmas{color:var(--ac);font-weight:500}
 {
 const $=id=>document.getElementById(id);
 const st=['Utah','Nevada','California','Idaho','Nebraska','Florida','Texas','South Carolina'];
-document.querySelector('.chips').innerHTML=st.map((s,i)=>`<span${i?'':' class="h"'}>${s}</span>`).join('');
+{const c=document.querySelector('.chips');if(c)c.innerHTML=st.map((s,i)=>`<span${i?'':' class="h"'}>${s}</span>`).join('')}
 $('c-state').innerHTML=st.concat('Other').map(s=>`<option>${s}</option>`).join('');
 $('c-svc').innerHTML=['Tax preparation','Tax planning','Payroll','Bookkeeping','Sales tax','Business consulting','Business entity selection','Notary public','Retirement planning','Not sure yet'].map(s=>`<option>${s}</option>`).join('');
 $('yr').textContent=new Date().getFullYear();
